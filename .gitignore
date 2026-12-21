@@ -1,0 +1,7 @@
+# Local fdroidserver config - NEVER commit (contains keystore passwords)
+config.yml
+keystore.p12
+
+# Working directories
+tmp/
+srclibs/

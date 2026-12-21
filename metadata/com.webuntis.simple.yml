@@ -1,0 +1,27 @@
+Categories:
+  - School
+License: MIT
+AuthorName: Jean-Marc Autexier
+AuthorWebSite: https://github.com/jmau2002
+WebSite: https://github.com/jmau2002/webuntisng
+SourceCode: https://github.com/jmau2002/webuntisng
+IssueTracker: https://github.com/jmau2002/webuntisng/issues
+Translation: https://github.com/jmau2002/webuntisng
+
+Name: WebUntisNG
+Summary: WebUntis client with timetable, grades and AI assistant
+
+Description: |-
+  Unofficial WebUntis client for Android with a local-first approach:
+  
+  * Timetable, homework and messages from WebUntis
+  * Subject management with link collections and backpack check
+  * Grade tracker (1-20 scale) with target grade calculator
+  * AI assistant (Mistral API, own API key required): knows all app data,
+    can search the internet and create entries for you
+  * Worksheet/whiteboard photo scan via Mistral Vision
+  * ICS calendar export, timetable change notifications
+  * Home-screen widget and exam countdown
+  
+  Your WebUntis credentials and the Mistral API key are stored encrypted
+  on the device only.
